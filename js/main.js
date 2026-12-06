@@ -112,13 +112,16 @@ function renderActualites() {
     <article class="card actu-card reveal">
       ${a.video
         ? `<video src="${esc(a.video)}" controls playsinline preload="metadata" class="actu-video"></video>`
-        : `<img src="${esc(a.img)}" alt="${esc(a.alt || a.titre)}" loading="lazy">`}
+        : a.lien
+          ? `<a href="${esc(a.lien)}"><img src="${esc(a.img)}" alt="${esc(a.alt || a.titre)}" loading="lazy"></a>`
+          : `<img src="${esc(a.img)}" alt="${esc(a.alt || a.titre)}" loading="lazy">`}
       <div class="actu-body">
         <div class="actu-date">${esc(a.date)}</div>
         <h3>${esc(a.titre)}</h3>
         <p>${esc(a.resume)}</p>
-        <button class="btn btn-sm btn-outline-lire actu-btn" style="color:var(--blue);border:1.5px solid var(--line)"
-          data-index="${i}">Lire la suite</button>
+        ${a.lien
+          ? `<a href="${esc(a.lien)}" class="btn btn-sm btn-blue">Lire l'article</a>`
+          : `<button class="btn btn-sm btn-outline-lire actu-btn" style="color:var(--blue);border:1.5px solid var(--line)" data-index="${i}">Lire la suite</button>`}
       </div>
     </article>`).join("");
 }
