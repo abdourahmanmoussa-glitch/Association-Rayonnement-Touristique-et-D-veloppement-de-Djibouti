@@ -101,6 +101,12 @@ const RTD_DEFAULT_DATA = {
   ],
 
   actualites: [
+         { img: "assets/img/miniature.jpg",
+      alt: "Forum sur le bénévolat et le développement",
+      titre: "Djibouti accueille un Forum sur le bénévolat et le développement",
+      date: "6 décembre 2026",
+      resume: "La Bibliothèque nationale a accueilli le Forum organisé par l'Association Rayonnement Touristique et Développement de Djibouti avec le Centre Al-Hakim, réunissant responsables, experts et jeunes.",
+      lien: "article-forum-benevolat.html" },
     { img: "assets/img/photos/damerjog.jpg",
       alt: "Lancement du projet énergétique de Damerjog",
       titre: "Djibouti lance un projet énergétique stratégique de 160 millions de dollars à Damerjog",
